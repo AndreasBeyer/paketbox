@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="92mm" viewBox="0 0 481.8897637795276 260.78740157480314" stroke-linecap="round" stroke-linejoin="round" xml:lang="de" role="img" aria-labelledby="titel text">
+<title id="titel">So funktioniert der geteilte Boden der Paketbox</title>
+<desc id="text">Schematischer Frontschnitt im Normalbetrieb. Der Türkontakt startet die Wartezeit. Der Raspberry Pi steuert den Magnetbolzen an. Zwei Bodenklappen öffnen sich nach unten, das Paket fällt ins untere Fach. Nach dem Schließen ist die Ablage für das nächste Paket frei.</desc>
+<defs>
+<pattern id="Schnitt" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#F5E0BF"/><path d="M0 4L4 0" stroke="#9D7445" stroke-width=".52"/></pattern>
+</defs>
+<g id="Schritt-1" transform="translate(0 0)">
+<circle cx="16.5" cy="11" r="8" fill="#006A69" stroke="none" stroke-width="1"/>
+<text x="16.5" y="14.4" font-family="Open Sans, sans-serif" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="29.5" y="15" font-family="Open Sans, sans-serif" font-size="11.4" font-weight="700" fill="#152F3A" >Paket einlegen</text>
+<g id="Querschnitt-1" transform="translate(80.31496062992126 29)">
+<rect x="-45" y="6" width="90" height="113" rx="0" fill="url(#Schnitt)" stroke="#152F3A" stroke-width="1.05"/>
+<rect x="-39" y="8" width="78" height="109" rx="0" fill="#F3F6F4" stroke="#152F3A" stroke-width="0.95"/>
+<path d="M-38.4 8.5 H38.5 V13 H-34 V116 H-38.4Z" stroke="none" stroke-width="0" fill="#DBE5E3" />
+<path d="M-34 116 V13 H38" stroke="#ABBCB9" stroke-width="0.48" fill="none" />
+<rect x="-47" y="1.5" width="94" height="7.2" rx="0.5" fill="#BDCBCD" stroke="#152F3A" stroke-width="1.05"/>
+<path d="M-45 3 H45" stroke="#fff" stroke-width="0.8" fill="none" />
+<rect x="-46" y="117" width="92" height="5.5" rx="0" fill="#BDCBCE" stroke="#152F3A" stroke-width="1"/>
+<path d="M-54 123H54" stroke="#152F3A" stroke-width="0.95" fill="none" />
+<path d="M-48 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-41.8 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-35.6 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-29.4 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-23.2 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-17 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-10.799999999999997 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-4.600000000000001 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M1.6000000000000014 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M7.800000000000004 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M14 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M20.200000000000003 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M26.400000000000006 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M32.60000000000001 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M38.8 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M45 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<g id="Klappe-1-links" transform="translate(-36 50)">
+<g transform="rotate(0)">
+<rect x="0" y="-2.8" width="35.42" height="5.6" rx="0.6" fill="#218E88" stroke="#152F3A" stroke-width="1"/>
+<path d="M2 -1.2 H34" stroke="#9DD9CE" stroke-width="0.82" fill="none" />
+</g>
+<circle cx="0" cy="0" r="4.2" fill="#152F3A" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="2.85" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="1.45" fill="#152F3A" stroke="none" stroke-width="1"/>
+</g>
+<g id="Klappe-1-rechts" transform="translate(36 50) scale(-1 1)">
+<g transform="rotate(0)">
+<rect x="0" y="-2.8" width="35.42" height="5.6" rx="0.6" fill="#218E88" stroke="#152F3A" stroke-width="1"/>
+<path d="M2 -1.2 H34" stroke="#9DD9CE" stroke-width="0.82" fill="none" />
+</g>
+<circle cx="0" cy="0" r="4.2" fill="#152F3A" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="2.85" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="1.45" fill="#152F3A" stroke="none" stroke-width="1"/>
+</g>
+<g id="Lichtschranke-1" transform="">
+<path d="M-36 90H36" stroke="#973E18" stroke-width="1.25" fill="none" stroke-dasharray="3.1 2.7"/>
+<rect x="-40.25" y="86.5" width="4.5" height="7" rx="0.55" fill="#8E3B18" stroke="#152F3A" stroke-width="0.8"/>
+<path d="M-37 88.5 v3" stroke="#FFDF94" stroke-width="0.78" fill="none" />
+<rect x="35.75" y="86.5" width="4.5" height="7" rx="0.55" fill="#8E3B18" stroke="#152F3A" stroke-width="0.8"/>
+<path d="M37 88.5 v3" stroke="#FFDF94" stroke-width="0.78" fill="none" />
+</g>
+<g id="Paket-1" transform="translate(0 46.7) scale(.84)">
+<rect x="-18" y="-24" width="36" height="24" rx="0.7" fill="#F9B560" stroke="#152F3A" stroke-width="1.08"/>
+<path d="M-16 -23 H16" stroke="#FFDD9F" stroke-width="1" fill="none" />
+<path d="M-3.5 -23.6 V-15 L-1 -16 L1 -15 L3.5 -16 V-23.6" stroke="#755128" stroke-width="0.6" fill="#FFE5A6" />
+<rect x="2" y="-11.2" width="12.5" height="8.5" rx="0.4" fill="#fff" stroke="#815333" stroke-width="0.5"/>
+<path d="M4.2 -9.5 v4.6" stroke="#152F3A" stroke-width="0.8" fill="none" />
+<path d="M5.550000000000001 -9.5 v4.6" stroke="#152F3A" stroke-width="0.4" fill="none" />
+<path d="M6.9 -9.5 v4.6" stroke="#152F3A" stroke-width="1" fill="none" />
+<path d="M8.25 -9.5 v4.6" stroke="#152F3A" stroke-width="0.6" fill="none" />
+<path d="M9.600000000000001 -9.5 v4.6" stroke="#152F3A" stroke-width="0.35" fill="none" />
+<path d="M10.95 -9.5 v4.6" stroke="#152F3A" stroke-width="0.9" fill="none" />
+<path d="M12.3 -9.5 v4.6" stroke="#152F3A" stroke-width="0.45" fill="none" />
+<path d="M-14 -4h7M-14 -6.5h4" stroke="#805627" stroke-width="0.85" fill="none" />
+</g>
+<g id="Zustellertuer-1" transform="translate(46 22)">
+<circle cx="0" cy="0" r="11.3" fill="#fff" stroke="#006A69" stroke-width="1"/>
+<path d="M-1 -1 V-4 a4 4 0 0 1 8 0 v1" stroke="#006A69" stroke-width="1.9" fill="none" />
+<rect x="-6" y="-1.7" width="12" height="8.5" rx="1.1" fill="#006A69" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="1.5" r="1.15" fill="#fff" stroke="none" stroke-width="1"/>
+<path d="M0 2v2" stroke="#fff" stroke-width="1.1" fill="none" />
+</g>
+</g>
+<text x="8.5" y="169" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >Zwei Klappen tragen das Paket.</text>
+<text x="8.5" y="180.9" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >Ein Seilzug schließt die Tür.</text>
+<text x="8.5" y="192.8" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >Bleibt sie 60 Sekunden zu,</text>
+<text x="8.5" y="204.7" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >steuert der Raspberry Pi den</text>
+<text x="8.5" y="216.6" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >Magnetbolzen an.</text>
+</g>
+<g id="Schritt-2" transform="translate(160.62992125984252 0)">
+<path d="M0 3 V216" stroke="#B7C7C4" stroke-width="0.62" fill="none" />
+<circle cx="16.5" cy="11" r="8" fill="#006A69" stroke="none" stroke-width="1"/>
+<text x="16.5" y="14.4" font-family="Open Sans, sans-serif" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="29.5" y="15" font-family="Open Sans, sans-serif" font-size="11.4" font-weight="700" fill="#152F3A" >Boden öffnen</text>
+<g id="Querschnitt-2" transform="translate(80.31496062992126 29)">
+<rect x="-45" y="6" width="90" height="113" rx="0" fill="url(#Schnitt)" stroke="#152F3A" stroke-width="1.05"/>
+<rect x="-39" y="8" width="78" height="109" rx="0" fill="#F3F6F4" stroke="#152F3A" stroke-width="0.95"/>
+<path d="M-38.4 8.5 H38.5 V13 H-34 V116 H-38.4Z" stroke="none" stroke-width="0" fill="#DBE5E3" />
+<path d="M-34 116 V13 H38" stroke="#ABBCB9" stroke-width="0.48" fill="none" />
+<rect x="-47" y="1.5" width="94" height="7.2" rx="0.5" fill="#BDCBCD" stroke="#152F3A" stroke-width="1.05"/>
+<path d="M-45 3 H45" stroke="#fff" stroke-width="0.8" fill="none" />
+<rect x="-46" y="117" width="92" height="5.5" rx="0" fill="#BDCBCE" stroke="#152F3A" stroke-width="1"/>
+<path d="M-54 123H54" stroke="#152F3A" stroke-width="0.95" fill="none" />
+<path d="M-48 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-41.8 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-35.6 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-29.4 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-23.2 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-17 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-10.799999999999997 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-4.600000000000001 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M1.6000000000000014 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M7.800000000000004 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M14 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M20.200000000000003 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M26.400000000000006 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M32.60000000000001 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M38.8 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M45 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<g id="Klappe-2-links" transform="translate(-36 50)">
+<path d="M3 0H35.5" stroke="#526970" stroke-width="0.9" fill="none" stroke-dasharray="3 2.8"/>
+<path d="M7 -13 Q16 -10 16 1 Q16 10 11 14" stroke="#006A69" stroke-width="1.65" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(8.5 17) rotate(134) scale(0.94)" fill="#006A69"/>
+<g transform="rotate(79)">
+<rect x="0" y="-2.8" width="35.42" height="5.6" rx="0.6" fill="#218E88" stroke="#152F3A" stroke-width="1"/>
+<path d="M2 -1.2 H34" stroke="#9DD9CE" stroke-width="0.82" fill="none" />
+</g>
+<circle cx="0" cy="0" r="4.2" fill="#152F3A" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="2.85" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="1.45" fill="#152F3A" stroke="none" stroke-width="1"/>
+</g>
+<g id="Klappe-2-rechts" transform="translate(36 50) scale(-1 1)">
+<path d="M3 0H35.5" stroke="#526970" stroke-width="0.9" fill="none" stroke-dasharray="3 2.8"/>
+<path d="M7 -13 Q16 -10 16 1 Q16 10 11 14" stroke="#006A69" stroke-width="1.65" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(8.5 17) rotate(134) scale(0.94)" fill="#006A69"/>
+<g transform="rotate(79)">
+<rect x="0" y="-2.8" width="35.42" height="5.6" rx="0.6" fill="#218E88" stroke="#152F3A" stroke-width="1"/>
+<path d="M2 -1.2 H34" stroke="#9DD9CE" stroke-width="0.82" fill="none" />
+</g>
+<circle cx="0" cy="0" r="4.2" fill="#152F3A" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="2.85" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="1.45" fill="#152F3A" stroke="none" stroke-width="1"/>
+</g>
+<g id="Lichtschranke-2" transform="">
+<path d="M-36 90H36" stroke="#973E18" stroke-width="1.25" fill="none" stroke-dasharray="3.1 2.7"/>
+<rect x="-40.25" y="86.5" width="4.5" height="7" rx="0.55" fill="#8E3B18" stroke="#152F3A" stroke-width="0.8"/>
+<path d="M-37 88.5 v3" stroke="#FFDF94" stroke-width="0.78" fill="none" />
+<rect x="35.75" y="86.5" width="4.5" height="7" rx="0.55" fill="#8E3B18" stroke="#152F3A" stroke-width="0.8"/>
+<path d="M37 88.5 v3" stroke="#FFDF94" stroke-width="0.78" fill="none" />
+</g>
+<path d="M-10 28 V40 M-3 24 V34 M6 27 V40 M12 29 V36" stroke="#AC3D0C" stroke-width="1.15" fill="none" />
+<g id="Paket-2" transform="translate(0 65.5) scale(.84)">
+<rect x="-18" y="-24" width="36" height="24" rx="0.7" fill="#F9B560" stroke="#152F3A" stroke-width="1.08"/>
+<path d="M-16 -23 H16" stroke="#FFDD9F" stroke-width="1" fill="none" />
+<path d="M-3.5 -23.6 V-15 L-1 -16 L1 -15 L3.5 -16 V-23.6" stroke="#755128" stroke-width="0.6" fill="#FFE5A6" />
+<rect x="2" y="-11.2" width="12.5" height="8.5" rx="0.4" fill="#fff" stroke="#815333" stroke-width="0.5"/>
+<path d="M4.2 -9.5 v4.6" stroke="#152F3A" stroke-width="0.8" fill="none" />
+<path d="M5.550000000000001 -9.5 v4.6" stroke="#152F3A" stroke-width="0.4" fill="none" />
+<path d="M6.9 -9.5 v4.6" stroke="#152F3A" stroke-width="1" fill="none" />
+<path d="M8.25 -9.5 v4.6" stroke="#152F3A" stroke-width="0.6" fill="none" />
+<path d="M9.600000000000001 -9.5 v4.6" stroke="#152F3A" stroke-width="0.35" fill="none" />
+<path d="M10.95 -9.5 v4.6" stroke="#152F3A" stroke-width="0.9" fill="none" />
+<path d="M12.3 -9.5 v4.6" stroke="#152F3A" stroke-width="0.45" fill="none" />
+<path d="M-14 -4h7M-14 -6.5h4" stroke="#805627" stroke-width="0.85" fill="none" />
+</g>
+<path d="M0 70.5 V99.5" stroke="#fff" stroke-width="5.4" fill="none" />
+<path d="M0 70.5 V99.5" stroke="#AC3D0C" stroke-width="2.6" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(0 106) rotate(90) scale(1.45)" fill="#AC3D0C"/>
+<g id="Zustellertuer-2" transform="translate(46 22)">
+<circle cx="0" cy="0" r="11.3" fill="#fff" stroke="#152F3A" stroke-width="1"/>
+<path d="M-4 -1 V-4 a4 4 0 0 1 8 0 v3" stroke="#152F3A" stroke-width="1.9" fill="none" />
+<rect x="-6" y="-1.7" width="12" height="8.5" rx="1.1" fill="#152F3A" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="1.5" r="1.15" fill="#fff" stroke="none" stroke-width="1"/>
+<path d="M0 2v2" stroke="#fff" stroke-width="1.1" fill="none" />
+</g>
+</g>
+<text x="8.5" y="169" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >Zwei Linearantriebe schwenken</text>
+<text x="8.5" y="180.9" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >die Klappen nach unten. Durch</text>
+<text x="8.5" y="192.8" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >die Öffnung fällt das Paket ins</text>
+<text x="8.5" y="204.7" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >untere Fach. Die Zustellertür</text>
+<text x="8.5" y="216.6" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >bleibt dabei verriegelt.</text>
+</g>
+<g id="Schritt-3" transform="translate(321.25984251968504 0)">
+<path d="M0 3 V216" stroke="#B7C7C4" stroke-width="0.62" fill="none" />
+<circle cx="16.5" cy="11" r="8" fill="#006A69" stroke="none" stroke-width="1"/>
+<text x="16.5" y="14.4" font-family="Open Sans, sans-serif" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="29.5" y="15" font-family="Open Sans, sans-serif" font-size="11.4" font-weight="700" fill="#152F3A" >Tür freigeben</text>
+<g id="Querschnitt-3" transform="translate(80.31496062992126 29)">
+<rect x="-45" y="6" width="90" height="113" rx="0" fill="url(#Schnitt)" stroke="#152F3A" stroke-width="1.05"/>
+<rect x="-39" y="8" width="78" height="109" rx="0" fill="#F3F6F4" stroke="#152F3A" stroke-width="0.95"/>
+<path d="M-38.4 8.5 H38.5 V13 H-34 V116 H-38.4Z" stroke="none" stroke-width="0" fill="#DBE5E3" />
+<path d="M-34 116 V13 H38" stroke="#ABBCB9" stroke-width="0.48" fill="none" />
+<rect x="-47" y="1.5" width="94" height="7.2" rx="0.5" fill="#BDCBCD" stroke="#152F3A" stroke-width="1.05"/>
+<path d="M-45 3 H45" stroke="#fff" stroke-width="0.8" fill="none" />
+<rect x="-46" y="117" width="92" height="5.5" rx="0" fill="#BDCBCE" stroke="#152F3A" stroke-width="1"/>
+<path d="M-54 123H54" stroke="#152F3A" stroke-width="0.95" fill="none" />
+<path d="M-48 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-41.8 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-35.6 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-29.4 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-23.2 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-17 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-10.799999999999997 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M-4.600000000000001 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M1.6000000000000014 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M7.800000000000004 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M14 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M20.200000000000003 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M26.400000000000006 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M32.60000000000001 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M38.8 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<path d="M45 123.6 l-3 2.7" stroke="#526970" stroke-width="0.54" fill="none" />
+<g id="Klappe-3-links" transform="translate(-36 50)">
+<path d="M5 22 A24 24 0 0 0 22 11" stroke="#006A69" stroke-width="1.65" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(23.5 6.6) rotate(-71) scale(1.06)" fill="#006A69"/>
+<g transform="rotate(0)">
+<rect x="0" y="-2.8" width="35.42" height="5.6" rx="0.6" fill="#218E88" stroke="#152F3A" stroke-width="1"/>
+<path d="M2 -1.2 H34" stroke="#9DD9CE" stroke-width="0.82" fill="none" />
+</g>
+<circle cx="0" cy="0" r="4.2" fill="#152F3A" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="2.85" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="1.45" fill="#152F3A" stroke="none" stroke-width="1"/>
+</g>
+<g id="Klappe-3-rechts" transform="translate(36 50) scale(-1 1)">
+<path d="M5 22 A24 24 0 0 0 22 11" stroke="#006A69" stroke-width="1.65" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(23.5 6.6) rotate(-71) scale(1.06)" fill="#006A69"/>
+<g transform="rotate(0)">
+<rect x="0" y="-2.8" width="35.42" height="5.6" rx="0.6" fill="#218E88" stroke="#152F3A" stroke-width="1"/>
+<path d="M2 -1.2 H34" stroke="#9DD9CE" stroke-width="0.82" fill="none" />
+</g>
+<circle cx="0" cy="0" r="4.2" fill="#152F3A" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="2.85" fill="#fff" stroke="none" stroke-width="1"/>
+<circle cx="0" cy="0" r="1.45" fill="#152F3A" stroke="none" stroke-width="1"/>
+</g>
+<g id="Lichtschranke-3" transform="">
+<path d="M-36 90H36" stroke="#973E18" stroke-width="1.25" fill="none" stroke-dasharray="3.1 2.7"/>
+<rect x="-40.25" y="86.5" width="4.5" height="7" rx="0.55" fill="#8E3B18" stroke="#152F3A" stroke-width="0.8"/>
+<path d="M-37 88.5 v3" stroke="#FFDF94" stroke-width="0.78" fill="none" />
+<rect x="35.75" y="86.5" width="4.5" height="7" rx="0.55" fill="#8E3B18" stroke="#152F3A" stroke-width="0.8"/>
+<path d="M37 88.5 v3" stroke="#FFDF94" stroke-width="0.78" fill="none" />
+</g>
+<g id="Paket-3" transform="translate(0 116.5) scale(.84)">
+<rect x="-18" y="-24" width="36" height="24" rx="0.7" fill="#F9B560" stroke="#152F3A" stroke-width="1.08"/>
+<path d="M-16 -23 H16" stroke="#FFDD9F" stroke-width="1" fill="none" />
+<path d="M-3.5 -23.6 V-15 L-1 -16 L1 -15 L3.5 -16 V-23.6" stroke="#755128" stroke-width="0.6" fill="#FFE5A6" />
+<rect x="2" y="-11.2" width="12.5" height="8.5" rx="0.4" fill="#fff" stroke="#815333" stroke-width="0.5"/>
+<path d="M4.2 -9.5 v4.6" stroke="#152F3A" stroke-width="0.8" fill="none" />
+<path d="M5.550000000000001 -9.5 v4.6" stroke="#152F3A" stroke-width="0.4" fill="none" />
+<path d="M6.9 -9.5 v4.6" stroke="#152F3A" stroke-width="1" fill="none" />
+<path d="M8.25 -9.5 v4.6" stroke="#152F3A" stroke-width="0.6" fill="none" />
+<path d="M9.600000000000001 -9.5 v4.6" stroke="#152F3A" stroke-width="0.35" fill="none" />
+<path d="M10.95 -9.5 v4.6" stroke="#152F3A" stroke-width="0.9" fill="none" />
+<path d="M12.3 -9.5 v4.6" stroke="#152F3A" stroke-width="0.45" fill="none" />
+<path d="M-14 -4h7M-14 -6.5h4" stroke="#805627" stroke-width="0.85" fill="none" />
+</g>
+<g id="Zustellertuer-3" transform="translate(46 22)">
+<circle cx="0" cy="0" r="11.3" fill="#fff" stroke="#006A69" stroke-width="1"/>
+<path d="M-1 -1 V-4 a4 4 0 0 1 8 0 v1" stroke="#006A69" stroke-width="1.9" fill="none" />
+<rect x="-6" y="-1.7" width="12" height="8.5" rx="1.1" fill="#006A69" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="1.5" r="1.15" fill="#fff" stroke="none" stroke-width="1"/>
+<path d="M0 2v2" stroke="#fff" stroke-width="1.1" fill="none" />
+</g>
+</g>
+<text x="8.5" y="169" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >Ist die Lichtschranke frei,</text>
+<text x="8.5" y="180.9" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >schließen die Klappen. Erst</text>
+<text x="8.5" y="192.8" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >wenn beide Endschalter „zu“</text>
+<text x="8.5" y="204.7" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >melden, gibt der Pi die Tür für</text>
+<text x="8.5" y="216.6" font-family="Open Sans, sans-serif" font-size="9.25" font-weight="400" fill="#152F3A" >das nächste Paket wieder frei.</text>
+</g>
+<g id="Legende" transform="">
+<path d="M8 228 H474" stroke="#526970" stroke-width="0.65" fill="none" />
+<path d="M10 238 h12" stroke="#AC3D0C" stroke-width="2.1" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(25 238) rotate(0) scale(0.94)" fill="#AC3D0C"/>
+<text x="30" y="241" font-family="Open Sans, sans-serif" font-size="8.9" font-weight="600" fill="#152F3A" >Paketweg</text>
+<path d="M101 241 q4 -10 14 -6" stroke="#006A69" stroke-width="1.7" fill="none" />
+<path d="M0 0 L-7 -3.4 L-5.8 0 L-7 3.4 Z" transform="translate(118 237) rotate(33) scale(0.88)" fill="#006A69"/>
+<text x="122" y="241" font-family="Open Sans, sans-serif" font-size="8.9" font-weight="600" fill="#152F3A" >Klappenbewegung</text>
+<path d="M239 238h22" stroke="#973E18" stroke-width="1.4" fill="none" stroke-dasharray="3 2.8"/>
+<text x="266" y="241" font-family="Open Sans, sans-serif" font-size="8.9" font-weight="600" fill="#152F3A" >Lichtschranke</text>
+<text x="473" y="241" font-family="Open Sans, sans-serif" font-size="8.9" font-weight="600" fill="#526970" text-anchor="end">Schnitt im Normalbetrieb</text>
+</g>
+</svg>

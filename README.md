@@ -7,9 +7,19 @@
 
 Dieses Projekt steuert eine intelligente Paketbox mit einem **Raspberry Pi Zero W2**. Die Box kann Pakete sicher aufnehmen, automatisch verriegeln und entleeren. Die Steuerung erfolgt über zwei Elektormotoren und diverse Sensoren mit professioneller Fehlerbehandlung und Logging. Sensorein- und Motorausgänge sind galvanisch über Optokoppler vom Raspberry Pi getrennt.
 
+## So funktioniert die Paketbox
+
+Was passiert, wenn der nächste Paketbote kommt, bevor jemand die erste Lieferung abgeholt hat? Zwei bewegliche Bodenklappen trennen die Ablage von den Paketen darunter. Über eine separate Tür lässt sich das untere Fach leeren.
+
+![Drei Phasen im Schnitt. Das Paket liegt auf zwei Klappen, fällt beim Öffnen ins untere Fach und bleibt nach dem Schließen dort.](blueprint/funktionszeichnung/Paketbox-Heft.png)
+
+[Heftgrafik als PDF](blueprint/funktionszeichnung/Paketbox-Heft.pdf) · [Bearbeitbare SVG](blueprint/funktionszeichnung/Paketbox-Heft.svg?raw=true) · [Illustrierte A4-Übersicht](blueprint/funktionszeichnung/Paketbox-Funktionszeichnung.pdf) · [Alle Grafiken und Druckhinweise](blueprint/funktionszeichnung/)
+
+> **Quetschgefahr.** Die Grafik zeigt den Normalbetrieb. Die Klappen können auch bei offener Tür anlaufen. [Hinweise zur Verriegelung und zur Lichtschranke](#-verriegelung-und-sicherheit)
+
 ## ✨ Features
 - **Automatisches Öffnen und Schließen** der Entleerungsklappen
-- **Intelligente Türverriegelung** nach Paketeingang
+- **Automatische Türverriegelung** nach dem Schließen der Zustellertür
 - **Umfassende Sensorüberwachung** für alle Klappen und Türen
 - **Robuste Fehlerbehandlung** mit automatischen ERROR-States
 - **Professionelles Logging** mit Datei- und Console-Output
@@ -18,14 +28,14 @@ Dieses Projekt steuert eine intelligente Paketbox mit einem **Raspberry Pi Zero 
 - **Thread-sichere Zustandsverwaltung** mit Locking-Mechanismen
 - **Modulare Architektur** mit separaten Komponenten
 - **15-Minuten-Watchdog** für geöffnete Paketzustellertüren inkl. MQTT-Warnung und Auto-Entleerung
-- **Lichtschranke mit Notstopp** für Schutz vor Einklemmungen
+- **Lichtschranke** zur Prüfung vor und am Ende der Schließfahrt
 - **MQTT-basierte Steuerung** (Status, Zusteller/Briefkasten/Entleerung, Auto-Lock-Door)
 - **Zeitgesteuerte Türverriegelung** mit konfigurierbaren Sperrzeiten
 - **Ereignisse für Briefkasten & Paketbox** über MQTT Entleerungsbetrieb
 
 ## 🆕 Neueste Änderungen (Frühjahr 2026)
-- **Watchdog für geöffnete Türen**: In `handler.py` überwacht ein 15-Minuten-Timer offene Paketzustellertüren, verschickt bei Bedarf MQTT-Warnungen und startet automatisch den Entleerungszyklus.
-- **Zentraler TimerManager**: `TimerManager.py` verwaltet jetzt alle Motor-, Prüf- und Watchdog-Timer mit Thread-Lock, wodurch Nothalt-Szenarien sämtliche Timer zuverlässig abbrechen.
+- **Watchdog für die Zustellertür** – Bleibt die Tür 15 Minuten offen, versucht die Steuerung, eine MQTT-Warnung zu senden und die Bodenklappen bei offener Tür zu öffnen.
+- **Zentraler TimerManager** – `TimerManager.py` koordiniert Motor-, Prüf- und Watchdog-Timer. Schlägt das Abschalten der Relais fehl, bleiben die Abschalttimer aktiv.
 - **Verbesserter Fehler-Reset**: `ResetErrorState()` initialisiert Türsensoren neu, setzt Motorzustände sicher auf `STOPPED` und verhindert doppelte MQTT-Fehlerbenachrichtigungen.
 
 ### Korrektur: schnelles Öffnen und Schließen der Zustellertür
@@ -56,15 +66,11 @@ Schlägt die Freigabe eines Motorrelais fehl, wird keine Gegenfahrt gestartet. A
 
 Die Paketbox verfügt über mehrere spezialisierte Öffnungen:
 
-#### 1. **Paketzustellungsklappe** (mit Motorenantrieb)
-- Von der Straße/Gehweg zugänglich
-- Mit automatischem Seilzug-System ausgestattet (Feder + Gegengewicht)
-- Automatisches Schließen nach Paketeinwurf
-- **Automatisierte Entleerung**: Nach Paketeinwurf und Klappenschließung verriegelt ein Magnetbolzen die Tür
-- Zwei **Linearmotoren** fahren dann synchron die beiden unteren Entleerungsklappen auf
-- Pakete fallen durch die Linearmotoren-Klappen in den unteren Bereich
-- Klappen schließen automatisch nach vollständiger Öffnung
-- Tür entriegelt, wenn Klappen oben sind – Prozess kann erneut beginnen
+#### 1. **Paketzustellungsklappe**
+1. Von der Straße aus legt der Zusteller das Paket auf die beiden Bodenklappen. Ein Seilzug mit Feder und Gegengewicht schließt die Zustellertür.
+2. Beim Schließen startet der Türkontakt die Wartezeit, auch wenn das Fach leer ist. Bleibt die Tür geschlossen, steuert der Raspberry Pi nach 60 Sekunden den Magnetbolzen an. Die Wartezeit lässt sich in `config.py` ändern.
+3. Zwei Linearantriebe schwenken die Bodenklappen nach unten. Das Paket fällt ins untere Fach.
+4. Die Klappen schließen wieder, wenn beide die offene Endlage erreicht haben und die Lichtschranke kein Hindernis meldet. Erst wenn die Schließprüfung für beide Klappen „geschlossen“ ergibt, gibt die Steuerung die Zustellertür wieder frei.
 
 #### 2. **Briefkastenklappe**
 - Zum Entnehmen von Briefen aus dem integrierten Briefkasten
@@ -76,17 +82,13 @@ Die Paketbox verfügt über mehrere spezialisierte Öffnungen:
 
 ### 🔐 Verriegelung und Sicherheit
 
+> **Quetschgefahr.** Nach 15 Minuten können die Bodenklappen auch bei offener Zustellertür anlaufen. Nicht in den Bewegungsbereich greifen. Vor Arbeiten an der Mechanik die Motorversorgung abschalten und gegen Wiedereinschalten sichern.
+
 #### Magnetbolzen-System
-- **Automatische Verriegelung**: Nach Paketeinwurf wird die Paketzustellungstür mit einem Magnetbolzen verriegelt
-- Verhindert unbeabsichtigtes erneutes Öffnen während des Entleerungsvorgangs
-- Entsperrt automatisch, wenn die inneren Klappen wieder geschlossen sind
+Im Normalbetrieb soll der Magnetbolzen die Zustellertür während der Klappenfahrt verriegeln. Die Software prüft vor dem Öffnen der Bodenklappen nicht separat, ob der Bolzen tatsächlich eingerastet ist.
 
 #### Lichtschranke
-- **Position**: Unterhalb der elektrischen Entleerungsklappen
-- **Funktionen**:
-  - **Einklemmschutz**: Erkennt Hindernisse und unterbricht den Motorvorgang
-  - **Schutz vor Überfüllung**: Verhindert, dass zu viele Pakete eingelagert werden
-  - **Notfallvoraussetzung**: Auslöser für Nothalt-Szenarien
+Die Lichtschranke sitzt unterhalb der Bodenklappen. Meldet sie dort ein Hindernis, startet die Schließfahrt nicht. **Die Software garantiert keinen Sofortstopp während der Fahrt.**
 
 ### 📡 Sensorik und Steuerung
 
@@ -200,6 +202,7 @@ max_paket_box/
 ├── TimerManager.py                 # Timer-Verwaltung für Motoren
 ├── mqtt.py                         # MQTT-Integration für IoT-Benachrichtigungen
 ├── blueprint/
+│   ├── funktionszeichnung/         # Heftgrafik, Schnittansicht und A4-Übersicht
 │   ├── electronic_components.jpg   # Aufbau Schaltschrank mit Raspberry Pi
 │   ├── Paketbox Seitenansicht.jpg  # Technische Zeichnung Korpus Seitenasicht
 │   ├── Paketbox_Draufsicht.jpg     # Technische Zeichnung Korpus Draufsicht
@@ -227,7 +230,7 @@ Die `config.py` enthält alle Systemparameter und GPIO-Pin-Zuordnungen:
 
 ### Timer & Steuerung
 ```python
-CLOSURE_DELAY = 60              # Verzögerung vor dem Schließen der Klappen (Sekunden)
+CLOSURE_DELAY = 60              # Wartezeit ab Türschluss bis zum Öffnen der Bodenklappen (Sekunden)
 CLOSURE_TIMER_SECONDS = 65      # Zeit zum automatischen Schließen der Klappen
 OPENING_TIMER_SECONDS = 65      # Zeit zum automatischen Öffnen der Klappen
 DEBOUNCE_TIME = 0.2             # Entprellungszeit für Sensoren (Sekunden)
@@ -262,38 +265,19 @@ python paketbox.py  # Verwendet Fallback-Werte wenn MQTT nicht verfügbar
 - `home/raspi/briefkasten` - Briefkasten-Events
 - `home/raspi/paketboxleeren` - Paketbox-Entleerungs-Events
 
-## 🛡️ Lichtschranke - Sicherheitseinrichtung
-
-Die Lichtschranke ist eine kritische Sicherheitseinrichtung zum Schutz vor Einklemmungen:
-
-### Funktionsweise
-- **Lichtschranke** erfasst kontinuierlich den Betriebszustand
-- **Auslösung**: Wenn die Schranke unterbrochen wird (z.B. Finger/Hand im Weg)
-- **Notfall-Reaktion**: Motor stoppt sofort, um Verletzungen zu vermeiden
-- **Überwachung**: System protokolliert jede Auslösung im Logger
-
-### Sicherheitsprotokoll
-- ✅ **Sofortiger Motorstopp** bei Erkennung von Hindernissen
-- ✅ **Fehlerprotokollierung** für Wartungsstatistiken
-- ✅ **Manuelle Rückstellung** erforderlich nach Auslösung
-- ✅ **Integrale Prüfung** bei System-Reset
-
-Diese Funktion entspricht Sicherheitsanforderungen für automatische Türsysteme.
-
 ## ⚠️ Sicherheit & Fehlerbehandlung
 
+### Auswertung der Lichtschranke
+`paketbox.py` fragt die Eingänge etwa einmal pro Sekunde ab. Kurze Unterbrechungen können unbemerkt bleiben. `handler.py` prüft den gespeicherten Zustand vor dem Schließen und bei der abschließenden Endlagenprüfung. Meldet die Lichtschranke bei einer dieser Prüfungen ein Hindernis, wechselt die Steuerung in den Fehlerzustand. Eine Unterbrechung während der Fahrt löst keinen unmittelbaren Motorstopp aus.
+
 ### Automatische Fehlererkennung
-- **Lichtschran-Auslösung**: Sofortiger Motorstopp bei Oberflächenblockade
-- **Motor-Blockage**: Erkennung wenn Klappen nicht öffnen/schließen
-- **GPIO-Fehler**: Behandlung von Hardware-Fehlern
-- **Timer-Management**: Sichere Abbruchfunktionen für alle Timer
-- **Error-Recovery**: Automatische Wiederherstellung nach Fehlern
+Erreicht eine Klappe bei der Prüfung die erwartete Endlage nicht, meldet die Steuerung einen Fehler. Nach einem solchen Fehler oder einem Nothalt ist ein manueller Reset erforderlich. Vorher die Ursache beheben und den Bewegungsbereich freihalten.
 
 ### Reset-Funktionen
 ```python
 # Manueller Reset bei Fehlerzuständen
-handler.ResetErrorState()  # Setzt alle Fehler zurück
-handler.ResetDoors()       # Bringt Türen in sicheren Zustand
+handler.ResetErrorState()  # Prüft die Relaisfreigabe nach Abschaltfehlern und liest die Türzustände neu ein
+handler.ResetDoors()       # Kann eine Schließfahrt auslösen
 ```
 
 ## 🧪 Test-Coverage

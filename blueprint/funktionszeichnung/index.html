@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funktionszeichnung der Paketbox</title>
+  <style>
+    body {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 1rem 3%;
+      background: #f1f6f5;
+      color: #152f3c;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+    header { justify-content: space-between; }
+    h1 { font-size: clamp(1.5rem, 3vw, 2rem); }
+    a { color: #085954; font-weight: 600; }
+    nav a { padding: .5rem .85rem; border: 1px solid #aacdc7; border-radius: .5rem; background: white; text-decoration: none; }
+    nav a:first-child, nav a:hover, nav a:focus { background: #08756f; color: white; }
+    img { margin-top: .6rem; width: 100%; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Funktionszeichnung der Paketbox</h1>
+      <nav aria-label="Alle Druckdateien"><a href="Paketbox.zip" download>Beide Fassungen als ZIP</a></nav>
+    </header>
+    <header>
+      <h2>Heftgrafik</h2>
+      <nav aria-label="Heftgrafik">
+        <a href="Paketbox-Heft.pdf" download>PDF</a>
+        <a href="Paketbox-Heft.svg" download>SVG</a>
+        <a href="Paketbox-Heft.png" download>PNG</a>
+      </nav>
+    </header>
+    <img src="Paketbox-Heft.png" alt="Zwei Bodenklappen lassen das Paket nach unten fallen und trennen anschließend die Fächer wieder.">
+    <p><strong>Quetschgefahr.</strong> Nach 15 Minuten können die Klappen auch bei offener Tür anlaufen. Nicht in den Bewegungsbereich greifen. Die Software garantiert keinen Sofortstopp.</p>
+    <header>
+      <h2>A4-Übersicht</h2>
+      <nav aria-label="A4-Übersicht">
+        <a href="Paketbox-Funktionszeichnung.pdf" download>PDF</a>
+        <a href="Paketbox-Funktionszeichnung.svg" download>SVG</a>
+        <a href="Paketbox-Funktionszeichnung.png" download>PNG</a>
+      </nav>
+    </header>
+    <img src="Paketbox-Funktionszeichnung.png" alt="Illustrierte Schnittansicht mit fünf Schritten vom Einlegen bis zur Entnahme.">
+    <p><a href="Paketbox-Schnittansicht.png" download>KI-Illustration ohne Beschriftung herunterladen</a></p>
+  </main>
+</body>
+</html>
